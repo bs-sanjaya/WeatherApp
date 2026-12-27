@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherApp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="logo"><span class="logo-icon"><img src="images/mist.png" width="55px"></span><span class="brand">Weather<span class="brand-text 1">App</span></div>
+      <div class="header-right">
+        <div class="loc"><button id="currentLocationBtn" class="c-location-btn"><img src="images/placeholder.png" width="25px"><span class="loc-text">Current Location</span></button></div>
+      </div>
+    </header>
+
+    <main>
+      <div class="search-row">
+        <div class="search-box"><input type="text" placeholder="Search city..."></div>
+        <button class="search-btn"><img src="images/search.png" width="20px"></button>
+      </div>
+      
+    <div class="placeholder">
+        <img src="images/search-city.png" alt="Search a city name" width="400px"><br>
+        <div class="caption-text">Search City</div>
+        <div class="subcaption-text">Find out the weather conditions of the city</div>
+    </div>
+
+      <div class="weather">
+      <div class="hero">
+        <div class="hero-top">
+          <div>
+            <h2 class="city">Badulla</h2>
+            <p class="country">Sri Lanka</p>
+            <p class="date">Mon, 22 Sep 2025 &nbsp;|&nbsp; 12:30 PM</p>
+          </div>
+        </div>
+        <div class="hero-body">
+          <div class="temp-block">
+            <div class="temp-icon"><img src="images/clear.png" class="weather-icon" width="100px"></div>
+            <div>
+              <div class="deg">24°C</div>
+              <div class="desc">Partly Cloudy</div>
+            </div>
+          </div>
+          <div class="stats">
+            <div class="stat"><span class="icon"><img src="images/humidity icon.png" width="25px"></span><div><div class="label">Humidity</div><div class="value" id="humidity">75%</div></div></div>
+            <div class="divider"></div>
+            <div class="stat"><span class="icon"><img src="images/wind icon.png" width="25px"></span><div><div class="label">Wind Speed</div><div class="value" id="wind">12 km/h</div></div></div>
+            <div class="divider"></div>
+            <div class="stat"><span class="icon"><img src="images/high-temperature.png" width="25px"></span><div><div class="label">Feels Like</div><div class="value" id="realfeel">25°C</div></div></div>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="section-title">5 Day Forecast</h3>
+      <div class="forecast">
+        <div class="day-card"><div class="day">Mon</div><div class="date">22 Sep</div><div class="icon"><img src="images/clouds.png" width="70px"></div><div class="range">26° <span class="low">/ 18°</span></div><div class="cond">Partly Cloudy</div></div>
+        <div class="day-card"><div class="day">Tue</div><div class="date">23 Sep</div><div class="icon"><img src="images/snow.png" width="70px"></div><div class="range">27° <span class="low">/ 19°</span></div><div class="cond">Sunny</div></div>
+        <div class="day-card"><div class="day">Wed</div><div class="date">24 Sep</div><div class="icon"><img src="images/mist.png" width="70px"></div><div class="range">25° <span class="low">/ 17°</span></div><div class="cond">Light Rain</div></div>
+        <div class="day-card"><div class="day">Thu</div><div class="date">25 Sep</div><div class="icon"><img src="images/drizzle.png" width="70px"></div><div class="range">26° <span class="low">/ 18°</span></div><div class="cond">Partly Cloudy</div></div>
+        <div class="day-card"><div class="day">Fri</div><div class="date">26 Sep</div><div class="icon"><img src="images/clear.png" width="70px"></div><div class="range">24° <span class="low">/ 17°</span></div><div class="cond">Cloudy</div></div>
+      </div>
+      </div>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

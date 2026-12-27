@@ -1,0 +1,326 @@
+:root{
+    --blue:#3b82f6;
+    --navy:#1e293b;
+    --bg:#eef2f7;
+    --card:#ffffff;
+    --muted:#64748b;
+    padding-top: env(safe-area-inset-top,0px);
+    padding-bottom: env(safe-area-inset-bottom,0px);
+    box-sizing:border-box;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background: linear-gradient(180deg, rgba(180,205,230,.55), rgba(180,205,230,.75)),
+      url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1600&q=80') center/cover fixed;
+    min-height:100vh;;
+    display: flex;
+    justify-content: center;
+    padding: 32px 16px;
+}
+
+.app{
+    width: 100%;
+    max-width: 1000px;
+    background: rgba(255, 255, 255, .08);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 32px;
+    background: #fff;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:28px;
+    font-weight:600;
+    color:var(--navy);
+}
+
+.brand-text {
+    color: var(--blue);
+}
+
+.header-right{
+    display: flex;
+    align-items:center;
+    gap:24px;
+    color:var(--navy);
+    font-size:15px;
+}
+
+.loc{
+    display:flex;
+    align-items:center;
+    gap:6px;
+}
+
+ main{
+    padding:24px 32px 32px;
+}
+
+.c-location-btn{
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    font: inherit;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 10px;
+
+}
+
+.search-row{
+    display:flex;
+    gap:12px;
+    margin-bottom:24px;
+}
+
+.search-box{
+    flex:1;display:flex;
+    align-items:center;
+    gap:10px;
+    background:#fff;
+    border-radius:50px;
+    padding:14px 18px;
+    box-shadow:0 2px 8px rgba(20,40,70,.06);
+}
+
+.search-box input{
+    border:none;
+    outline:none;
+    font-size:16px;
+    flex:1;
+    background:transparent;
+    color:var(--navy);
+}
+
+.search-btn{
+    background: #fff;
+    color:#fff;
+    border:none;
+    border-radius:500px;
+    padding:0 32px;
+    cursor:pointer;
+  }
+
+.search-btn:hover{
+    background: #d2d2d2;;
+}
+
+.hero{
+    position:relative;
+    border-radius:16px;
+    overflow:hidden;
+    color:#fff;
+    padding:32px;
+    opacity: 0.8;
+    background-size: cover;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+}
+
+.hero {
+    background-size: cover;
+    background-position: center;
+    transition: background-image 0.5s; 
+    background-image: linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)), url(images/Clouds.jpeg);
+}
+
+.hero-top{
+    display:flex;
+    align-items:flex-start;
+    gap:8px;
+}
+
+.hero-top h2{
+    margin:0;
+    font-size:42px;
+}
+
+.hero-top p{
+    margin:5px 0 0;
+    font-size:16px;
+    opacity:.9;
+}
+
+ .hero-body{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    flex-wrap:wrap;
+    gap:14px;
+}
+
+.hero .temp-block{
+    margin-top: 100px;
+}
+
+
+.temp-block{
+    display:flex;
+    align-items:center;
+    gap:14px;
+}
+
+.temp-icon{
+    font-size:52px;
+}
+
+.temp-block .deg{
+    font-size:55px;
+    font-weight:700;
+    line-height:1;
+}
+
+.temp-block .desc{
+    font-size:16px;
+    margin-top:4px;
+    opacity:.95;
+}
+
+.placeholder{
+    display: flex;
+    flex-direction: column; /* Stacks the image and text vertically */
+    align-items: center;    /* Centers both items horizontally */
+    text-align: center;  
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.caption-text{
+    max-width: 100%;        /* Prevents the image from overflowing its container */
+    height: auto;           /* Maintains the aspect ratio */
+    margin-bottom: 12px;
+    font-size: 45px;
+    font-weight: 700;
+    color: var(--card)
+}
+
+.subcaption-text{
+    font-size: 20px;
+    color: var(--card);
+}
+
+.stats{
+    display:flex;
+    gap:20px;
+    font-size:14px;
+}
+
+.stat{
+    display:flex;
+    align-items:center;
+    flex-direction: column;
+    gap:8px;
+    
+    
+}
+
+.stat .icon{
+    font-size:10px;
+}
+
+.stat .label{
+    opacity:.85;
+    font-size:16px;
+    
+}
+
+.stat .value{
+    font-weight:700;
+    font-size:18px;
+    
+}
+
+.divider{
+    width:1px;
+    background:rgba(255,255,255,.35);
+    margin:0 4px;
+}
+
+  
+h3.section-title{
+    color:var(--navy);
+    font-size:20px;
+    margin:32px 0 16px;
+}
+
+.forecast{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:16px;
+  }
+  
+.day-card{
+    background:#fff;
+    border-radius:14px;
+    padding:20px 12px;
+    text-align:center;
+    box-shadow:0 2px 10px rgba(20,40,70,.06);
+  }
+  
+.day-card .day{font-weight:700;color:var(--navy);font-size:16px;}
+.day-card .date{color:var(--muted);font-size:12px;margin-bottom:8px;}
+.day-card .icon{font-size:32px;margin:6px 0;}
+.day-card .range{font-weight:700;color:var(--navy);font-size:15px;}
+.day-card .range .low{color:#94a3b8;font-weight:600;}
+.day-card .cond{color:var(--muted);font-size:13px;margin-top:4px;}
+
+.weather{
+    display: none;
+}
+
+@media (max-width: 600px) {
+    body { padding: 15px; }
+
+    header { padding: 10px 12px; gap: 8px; }
+    .logo { font-size: 20px; }
+    .logo img { width: 38px; }
+    .loc-text { font-size: 13px; }
+
+    main { padding: 16px 12px; }
+    .search-row { gap: 8px; }
+    .search-box { min-width: 0; padding: 12px 14px; }
+    .search-box input { min-width: 0; width: 100%; }
+    .search-btn { padding: 0 18px; }
+
+    .caption-text { font-size: 32px; }
+    .subcaption-text { font-size: 16px; }
+
+    .hero { padding: 20px 16px; }
+    .hero-top h2 { font-size: 30px; }
+    .hero .temp-block { margin-top: 40px; }
+    .temp-icon img { width: 75px; }
+    .temp-block .deg { font-size: 44px; }
+
+    .stats { width: 100%; justify-content: space-between; gap: 6px; }
+    .stat { text-align: center; }
+    .stat .label { font-size: 13px; }
+    .stat .value { font-size: 15px; }
+
+    /* swipe sideways to see all 5 days */
+    .forecast {
+        grid-template-columns: repeat(5, minmax(105px, 1fr));
+        gap: 10px;
+        overflow-x: auto;
+        padding-bottom: 8px;
+    }
+    .day-card { padding: 14px 8px; }
+}
